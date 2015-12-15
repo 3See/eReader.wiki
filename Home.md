@@ -1,18 +1,18 @@
 #Installation and Setup:#
 
-To begin installation, clone the repository into the directory of your choice.
+To begin installation, clone the repository into the directory of your choice:
 
     git clone https://github.com/3See/eReader.git
 
-Navigate to the root of the directory and install all dependencies using
+Navigate to the root of the directory and install all dependencies using:
 
     npm install
 
-To run the application, run grunt at the root of the repository.
+To run the application, run grunt at the root of the repository:
 
     grunt
 
-Now you can open the website through a browser on localhost:3000.
+Now you can open the website through a browser on localhost:3000
 
 #Setting up the Database:#
 

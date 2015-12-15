@@ -18,6 +18,6 @@ Now you can open the website through a browser on localhost:3000.
 
 navigate to the directory "config/env/" and add in this file:
 
-(Replace the values in db to connect the database.)
+(Replace the values with the correct keys to connect to the database of your choice.)
 
    [development.json5](http://pastebin.com/raw.php?i=1UYc8WQh)

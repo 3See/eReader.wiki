@@ -15,11 +15,10 @@ To run the application, run grunt at the root of the repository.
 The application will run on localhost:3000.
 
 #Setting up the Database:#
-
-   navigate to the directory "config/env/" and add in this file:
-   (Replace the values in db to connect the database.)
-   development.json5
-   `{
+navigate to the directory "config/env/" and add in this file:
+(Replace the values in db to connect the database.)
+development.json5
+    {
     // This is your MYSQL Database configuration
     // Fill in the appropriate key values
     db: {
@@ -46,5 +45,5 @@ The application will run on localhost:3000.
     google: {
         realm: "http://localhost:3000/",
         callbackURL: "http://localhost:3000/auth/google/callback"
+        }
     }
-}`

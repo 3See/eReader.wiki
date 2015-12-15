@@ -15,6 +15,9 @@ To run the application, run grunt at the root of the repository.
 Now you can open the website through a browser on localhost:3000.
 
 #Setting up the Database:#
+
 navigate to the directory "config/env/" and add in this file:
+
 (Replace the values in db to connect the database.)
+
     [development.json5](http://pastebin.com/raw.php?i=1UYc8WQh)

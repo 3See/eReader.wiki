@@ -1,5 +1,7 @@
 #Installation and Setup:#
 
+Before you begin you need to have Node, NPM, and MySQL installed.
+
 To begin installation, clone the repository into the directory of your choice:
 
     git clone https://github.com/3See/eReader.git
@@ -20,7 +22,7 @@ navigate to the directory "config/env/" and add in this file:
 
 (Replace the values with the correct keys to connect to the database of your choice.)
 
-   [development.json5](http://pastebin.com/raw.php?i=1UYc8WQh)
+   [development.json5](http://pastebin.com/raw.php?i=0QniuBch)
 
 ## Resources Used
 * Mean Stack Relational - https://github.com/jpotts18/mean-stack-relational

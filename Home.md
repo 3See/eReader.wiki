@@ -21,3 +21,7 @@ navigate to the directory "config/env/" and add in this file:
 (Replace the values with the correct keys to connect to the database of your choice.)
 
    [development.json5](http://pastebin.com/raw.php?i=1UYc8WQh)
+
+## Resources Used
+* Mean Stack Relational - https://github.com/jpotts18/mean-stack-relational
+* Bootstrap - http://getbootstrap.com/

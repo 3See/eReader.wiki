@@ -20,4 +20,4 @@ navigate to the directory "config/env/" and add in this file:
 
 (Replace the values in db to connect the database.)
 
-    [development.json5](http://pastebin.com/raw.php?i=1UYc8WQh)
+   [development.json5](http://pastebin.com/raw.php?i=1UYc8WQh)
